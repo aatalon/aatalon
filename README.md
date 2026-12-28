@@ -26,17 +26,7 @@ I'm an undergraduate student at the **University of Ottawa (Telfer School of Man
 - 📍 **Location:** Ottawa, Canada
 
 
----
 
-### 🚀 Featured Project
-
-<div align="center">
-  <a href="https://github.com/aatalon/sello">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aatalon&repo=sello&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=fd7cff&icon_color=7c60d1" alt="Sello Repo Card" />
-  </a>
-</div>
-
----
 
 ### 📊 GitHub Stats
 
