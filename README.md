@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7745bf,50:7c60d1,100:fd7cff&height=200&section=header&text=Hello,%20I'm%20Aatalon!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20uOttawa%20Student%20%E2%80%A2%20Builder&descAlignY=58&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7745bf,50:7c60d1,100:fd7cff&height=180&section=header&text=Hello,%20I'm%20Aatalon!&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=42" width="100%"/>
 </div>
 
 <!-- Dynamic Badges -->
