@@ -21,7 +21,7 @@
 
 I'm an undergraduate student at the **University of Ottawa (Telfer School of Management)** based in **Ottawa, ON**. I build personal and commissioned software projects ranging from web apps to full-stack tools with a focus on shipping clean, scalable applications.
 
-- 🔭 **Currently building:** [**Sello**](www.mysello.ca)
+- 🔭 **Currently building:** [**Sello**](https://www.mysello.ca)
 - 🌱 **Focus:** Larger full-stack applications & sharpening my engineering skills
 - 📍 **Location:** Ottawa, Canada
 
