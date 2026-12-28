@@ -28,12 +28,6 @@ I'm an undergraduate student at the **University of Ottawa (Telfer School of Man
 
 
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aatalon&show_icons=true&hide_border=true&bg_color=0d1117&title_color=fd7cff&icon_color=7c60d1&text_color=c9d1d9&count_private=true" alt="Aatalon's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aatalon&layout=compact&hide_border=true&bg_color=0d1117&title_color=fd7cff&text_color=c9d1d9" alt="Top Languages" />
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=aatalon&theme=tokyonight&hide_border=true&background=0d1117&ring=7c60d1&fire=fd7cff&currStreakLabel=fd7cff" alt="GitHub Streak" />
